@@ -91,7 +91,7 @@ for (let i as i32 = 0; i < 5; i = i + 1) {
 
 // For-in loop over a list
 let names as list<string> = ["Angara", "Ulumina"];
-for name in names {
+for (name in names) {
   io.println(1, "Hello, " + name + "!");
 }
 ```
