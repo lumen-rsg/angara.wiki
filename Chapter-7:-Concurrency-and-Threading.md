@@ -116,7 +116,7 @@ export func main() -> i64 {
   t2.join();
   
   io.println(1, "--- Final Shared Log ---");
-  for entry in shared_log {
+  for (entry in shared_log) {
     io.println(1, "- " + entry);
   }
 
